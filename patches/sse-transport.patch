@@ -1,5 +1,5 @@
 diff --git a/src/openminion/modules/llm/providers/transport/http.py b/src/openminion/modules/llm/providers/transport/http.py
-index 09a5d91..42870f5 100644
+index 09a5d915..42870f5d 100644
 --- a/src/openminion/modules/llm/providers/transport/http.py
 +++ b/src/openminion/modules/llm/providers/transport/http.py
 @@ -149,9 +149,37 @@ def _read_http_response(
